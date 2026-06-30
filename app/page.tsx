@@ -376,6 +376,8 @@ export default function Home() {
   );
 
   const setoresAmbasProntos = Boolean(setoresAmbasResolvidos.baixo && setoresAmbasResolvidos.cima);
+  const podeSalvarAmbas = setoresAmbasProntos && (novoPonto !== null || pontoSelecionado !== null);
+  const temSelecaoAtiva = pontoSelecionadoId !== null || novoPonto !== null;
 
   const exportarPontos = () => {
     const conteudo = JSON.stringify(pontos, null, 2);
@@ -468,14 +470,29 @@ export default function Home() {
     }, 1200);
   };
 
+  const desselecionarPonto = (opcoes?: { limparAmbas?: boolean }) => {
+    setPontoSelecionadoId(null);
+    setNovoPonto(null);
+    setNovoSetor("");
+    setIndiceEdicaoSetor(null);
+    setSetorCatalogoSelecionado(null);
+    setMenuSobreposto(null);
+
+    if (opcoes?.limparAmbas || andarSelecionado === "ambas") {
+      setSetorAmbasBaixo("");
+      setSetorAmbasCima("");
+    }
+  };
+
   const salvarSetoresAmbas = (xPercent: number, yPercent: number, baixo?: string, cima?: string) => {
     const setorBaixo = (baixo ?? resolverSetorCatalogo(setorAmbasBaixo)).trim();
     const setorCima = (cima ?? resolverSetorCatalogo(setorAmbasCima)).trim();
     if (!setorBaixo || !setorCima) return;
 
     const pontoAtual = pontoSelecionadoId ? pontos.find((p) => p.id === pontoSelecionadoId) : null;
-    const idAlvo =
-      pontoAtual && obterAndar(pontoAtual) === "ambas" ? pontoAtual.id : crypto.randomUUID();
+    const editandoAmbasExistente =
+      pontoAtual && obterAndar(pontoAtual) === "ambas" && !novoPonto;
+    const idAlvo = editandoAmbasExistente ? pontoAtual.id : crypto.randomUUID();
 
     setPontos((estadoAtual) => {
       const limpos = estadoAtual.filter((ponto) => {
@@ -500,12 +517,28 @@ export default function Home() {
       ];
     });
 
-    setSetorAmbasBaixo(setorBaixo);
-    setSetorAmbasCima(setorCima);
-    setPontoSelecionadoId(idAlvo);
-    setNovoPonto(null);
-    setIndiceEdicaoSetor(null);
+    desselecionarPonto({ limparAmbas: true });
     iniciarDestaqueMapa();
+  };
+
+  const obterPosicaoAmbas = () => {
+    if (novoPonto) return novoPonto;
+    if (pontoSelecionado) {
+      return { xPercent: pontoSelecionado.xPercent, yPercent: pontoSelecionado.yPercent };
+    }
+    return null;
+  };
+
+  const salvarAmbasAtual = () => {
+    const posicao = obterPosicaoAmbas();
+    if (!posicao || !setoresAmbasProntos) return;
+
+    salvarSetoresAmbas(
+      posicao.xPercent,
+      posicao.yPercent,
+      setoresAmbasResolvidos.baixo,
+      setoresAmbasResolvidos.cima,
+    );
   };
 
   const aoClicarMapa = (evento: MouseEvent<HTMLDivElement>) => {
@@ -520,8 +553,10 @@ export default function Home() {
     if (andarSelecionado === "ambas") {
       const setorBaixo = setoresAmbasResolvidos.baixo;
       const setorCima = setoresAmbasResolvidos.cima;
+
       if (!setorBaixo || !setorCima) {
         setNovoPonto({ xPercent, yPercent });
+        setPontoSelecionadoId(null);
         return;
       }
 
@@ -542,7 +577,6 @@ export default function Home() {
             ponto.id === existente.id ? { ...ponto, xPercent, yPercent } : ponto,
           ),
         );
-        setPontoSelecionadoId(existente.id);
       } else {
         const novoId = crypto.randomUUID();
         const pontoCriado: Ponto = {
@@ -553,12 +587,13 @@ export default function Home() {
           andar: andarSelecionado,
         };
         setPontos((estadoAtual) => [...estadoAtual, pontoCriado]);
-        setPontoSelecionadoId(novoId);
       }
 
-      setNovoSetor(setor);
       setNovoPonto(null);
       setIndiceEdicaoSetor(null);
+      setPontoSelecionadoId(null);
+      setSetorCatalogoSelecionado(null);
+      setNovoSetor("");
       iniciarDestaqueMapa();
       return;
     }
@@ -623,8 +658,6 @@ export default function Home() {
 
     if (andarSelecionado === "ambas") {
       const setor = resolverSetorCatalogo(nome);
-      setPontoSelecionadoId(null);
-      setNovoPonto(null);
       setIndiceEdicaoSetor(null);
 
       setSetorAmbasBaixo((baixoAtual) => {
@@ -652,24 +685,34 @@ export default function Home() {
   };
 
   const definirAndarParaNovo = (andar: Andar) => {
+    if (andar === andarSelecionado) return;
+
+    const andarAnterior = andarSelecionado;
     setAndarSelecionado(andar);
-    setPontoSelecionadoId(null);
-    setNovoPonto(null);
-    setIndiceEdicaoSetor(null);
     setMenuSobreposto(null);
+    setIndiceEdicaoSetor(null);
+    setSetorCatalogoSelecionado(null);
+    setNovoSetor("");
 
     if (andar === "ambas") {
-      setSetorCatalogoSelecionado(null);
-      setNovoSetor("");
+      if (andarAnterior !== "ambas") {
+        setPontoSelecionadoId(null);
+        setNovoPonto(null);
+        setSetorAmbasBaixo("");
+        setSetorAmbasCima("");
+      }
       return;
     }
 
+    setPontoSelecionadoId(null);
+    setNovoPonto(null);
     setSetorAmbasBaixo("");
     setSetorAmbasCima("");
   };
 
   const definirAndarDoPontoSelecionado = (andar: Andar) => {
     if (!pontoSelecionado) return;
+    if (andar === obterAndar(pontoSelecionado)) return;
 
     const id = pontoSelecionado.id;
     setAndarSelecionado(andar);
@@ -1212,7 +1255,8 @@ export default function Home() {
               {MODO_EDICAO && andarSelecionado === "ambas" && (
                 <div className="space-y-3 rounded-xl border border-amber-200 bg-amber-50/50 p-3">
                   <p className="text-xs text-amber-950">
-                    Preencha os dois setores e clique no mapa. Aparece <strong>um ponto amarelo</strong> com os 2 setores.
+                    Preencha os setores, clique no mapa e salve. Após salvar, limpa sozinho para o
+                    próximo ponto. Use <strong>Desselecionar</strong> para cancelar antes de salvar.
                   </p>
                   <div className="space-y-2">
                     <label htmlFor="setor-ambas-baixo" className="text-xs font-medium text-zinc-700">
@@ -1254,12 +1298,43 @@ export default function Home() {
                       ))}
                     </datalist>
                   </div>
-                  {setoresAmbasProntos && (
+                  <div className="flex flex-col gap-2 sm:flex-row">
+                    <button
+                      type="button"
+                      onClick={salvarAmbasAtual}
+                      disabled={!podeSalvarAmbas}
+                      className="flex-1 rounded-xl border border-amber-400 bg-amber-400 px-3 py-2.5 text-sm font-semibold text-amber-950 shadow-sm transition hover:bg-amber-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-500/30 disabled:cursor-not-allowed disabled:border-zinc-200 disabled:bg-zinc-100 disabled:text-zinc-400"
+                    >
+                      Salvar 2 setores
+                    </button>
+                    {temSelecaoAtiva && (
+                      <button
+                        type="button"
+                        onClick={() => desselecionarPonto({ limparAmbas: true })}
+                        className="rounded-xl border border-zinc-300 bg-white px-3 py-2.5 text-sm font-semibold text-zinc-800 shadow-sm transition hover:bg-zinc-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-zinc-500/20 sm:shrink-0"
+                      >
+                        Desselecionar
+                      </button>
+                    )}
+                  </div>
+                  {!novoPonto && !pontoSelecionado && setoresAmbasProntos && (
+                    <p className="text-xs text-amber-900">Clique no mapa para escolher a posição.</p>
+                  )}
+                  {setoresAmbasProntos && (novoPonto || pontoSelecionado) && (
                     <p className="text-xs font-semibold text-amber-900">
-                      Pronto — clique no mapa para salvar os 2 setores.
+                      Pronto — clique em Salvar ou no mapa para confirmar.
                     </p>
                   )}
                 </div>
+              )}
+              {MODO_EDICAO && temSelecaoAtiva && andarSelecionado !== "ambas" && (
+                <button
+                  type="button"
+                  onClick={() => desselecionarPonto()}
+                  className="w-full rounded-xl border border-zinc-300 bg-white px-3 py-2 text-sm font-semibold text-zinc-800 shadow-sm transition hover:bg-zinc-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-zinc-500/20"
+                >
+                  Desselecionar
+                </button>
               )}
               {MODO_EDICAO && andarSelecionado !== "ambas" && (
                 <div className="rounded-xl border border-zinc-200 bg-zinc-50/80 px-3 py-2 text-xs text-zinc-700">
