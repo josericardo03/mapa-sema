@@ -128,21 +128,19 @@ function classeBotaoAndar(andar: Andar, ativo: boolean, tamanho: "grande" | "peq
 function classeMarcadorMapa(andarVisual: "baixo" | "cima" | "ambas", selecionado: boolean) {
   const tamanho = selecionado ? "h-5 w-5 ring-4" : "h-4 w-4 hover:scale-110";
 
+  if (selecionado) {
+    return `${tamanho} border-violet-200 bg-violet-500 ring-violet-300/70`;
+  }
+
   if (andarVisual === "ambas") {
-    return selecionado
-      ? `${tamanho} border-amber-200 bg-amber-400 ring-amber-300/70`
-      : `${tamanho} border-white/90 bg-amber-400`;
+    return `${tamanho} border-white/90 bg-amber-400`;
   }
 
   if (andarVisual === "cima") {
-    return selecionado
-      ? `${tamanho} border-sky-200 bg-blue-600 ring-sky-200/70`
-      : `${tamanho} border-white/90 bg-blue-600`;
+    return `${tamanho} border-white/90 bg-blue-600`;
   }
 
-  return selecionado
-    ? `${tamanho} border-rose-200 bg-red-600 ring-rose-200/70`
-    : `${tamanho} border-white/90 bg-red-600`;
+  return `${tamanho} border-white/90 bg-red-600`;
 }
 
 function zIndexMarcador(andarVisual: "baixo" | "cima" | "ambas") {
@@ -1003,12 +1001,14 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap items-center gap-2 md:justify-end">
+              {MODO_EDICAO && (
               <span className="rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs text-zinc-700 shadow-sm">
                 Posicionados:{" "}
                 <span className="font-semibold text-zinc-900">
                   {totalPosicionados}/{listaSetores.length}
                 </span>
               </span>
+              )}
               <span className="rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs text-zinc-700 shadow-sm">
                 Pontos: <span className="font-semibold text-zinc-900">{pontos.length}</span>
               </span>
@@ -1107,6 +1107,10 @@ export default function Home() {
                 <span className="flex items-center gap-1.5">
                   <span className="h-2.5 w-2.5 rounded-full bg-amber-400" />
                   Em ambas
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <span className="h-2.5 w-2.5 rounded-full bg-violet-500" />
+                  Selecionado
                 </span>
               </span>
             </div>
@@ -1217,6 +1221,7 @@ export default function Home() {
           </div>
 
           <aside className="space-y-5 rounded-2xl border border-zinc-200/80 bg-white/80 p-5 shadow-sm ring-1 ring-black/5 backdrop-blur lg:sticky lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:overflow-auto">
+            {MODO_EDICAO && (
             <div className="space-y-3">
               <div>
                 <div className="text-xs font-medium uppercase tracking-wide text-zinc-500">Posicionar</div>
@@ -1348,7 +1353,9 @@ export default function Home() {
                 </div>
               )}
             </div>
+            )}
 
+            {MODO_EDICAO && (
             <div className="space-y-3 border-t border-zinc-200/80 pt-5">
               <div className="flex items-end justify-between gap-3">
                 <div>
@@ -1429,8 +1436,9 @@ export default function Home() {
                 })}
               </ul>
             </div>
+            )}
 
-            <div className="space-y-3 border-t border-zinc-200/80 pt-5">
+            <div className={`space-y-3 ${MODO_EDICAO ? "border-t border-zinc-200/80 pt-5" : ""}`}>
               <div className="flex items-end justify-between gap-3">
                 <div>
                   <div className="text-xs font-medium uppercase tracking-wide text-zinc-500">Busca</div>
