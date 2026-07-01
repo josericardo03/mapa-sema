@@ -1,1 +1,679 @@
-[]
+[
+    {
+      "id": "d9cd70e6-6091-4702-bfde-7c7682ea7da2",
+      "xPercent": 22.15380022019444,
+      "yPercent": 8.28052947616362,
+      "setores": [
+        "Assessoria de Comunicação – ASCOM"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "a9790c1c-b5e2-4a02-b13c-a047a625c003",
+      "xPercent": 60.728880927055926,
+      "yPercent": 1.27392761171748,
+      "andar": "ambas",
+      "setorBaixo": "Superintendência de Infraestrutura Mineral, Industrial e Serviços – SUIMIS",
+      "setorCima": "Apoio de Gabinete – GD",
+      "setores": [
+        "Superintendência de Infraestrutura Mineral, Industrial e Serviços – SUIMIS",
+        "Apoio de Gabinete – GD"
+      ]
+    },
+    {
+      "id": "23a2ccf6-6c78-4faa-89dd-145e8f09a9bd",
+      "xPercent": 22.15380022019444,
+      "yPercent": 12.526954848555219,
+      "setores": [
+        "CEHIDRO",
+        "CEHIDRO"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "573d8c3e-e7f3-40e1-ad4f-1345fd19e329",
+      "xPercent": 22.15380022019444,
+      "yPercent": 4.88338917825034,
+      "setores": [
+        "CEPESCA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "0b42be64-9f06-496c-9185-c33bbd828d94",
+      "xPercent": 19.406967847879226,
+      "yPercent": 10.19142089373984,
+      "setores": [
+        "Comitê Estadual de Gestão do Fogo – CEGP"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "9bc026f1-7d90-4705-8abc-f9b9f5947228",
+      "xPercent": 16.301852992218553,
+      "yPercent": 3.60946156653286,
+      "setores": [
+        "CONSEMA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "8ca89081-ed47-4124-a894-c1ec02a6436d",
+      "xPercent": 69.44708802179552,
+      "yPercent": 40.341041037720196,
+      "andar": "ambas",
+      "setorBaixo": "Gabinete do Secretário Adjunto de Gestão Sistêmica – GSAAS",
+      "setorCima": "Comissão de Ética – CE",
+      "setores": [
+        "Gabinete do Secretário Adjunto de Gestão Sistêmica – GSAAS",
+        "Comissão de Ética – CE"
+      ]
+    },
+    {
+      "id": "c93f99ce-c266-4790-b4f4-6e391d6cba4c",
+      "xPercent": 69.44708802179552,
+      "yPercent": 44.5874664101118,
+      "setores": [
+        "Superintendência de Biodiversidade – SUBIO",
+        "Superintendência de Biodiversidade – SUBIO"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "402c5ec5-7836-45a6-94b6-ae5c4ebaec60",
+      "xPercent": 72.5522028774562,
+      "yPercent": 40.12871976910062,
+      "setores": [
+        "Coordenadoria de Unidade de Conservação / Gerência de Regularização Fundiária – CUCO"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "f6531b44-2650-492c-8de1-6da05f9a61a2",
+      "xPercent": 80.91212748885033,
+      "yPercent": 30.36194141259994,
+      "andar": "ambas",
+      "setorBaixo": "Coordenadoria de Orçamento e Convênios – COC",
+      "setorCima": "Coordenadoria de Mudanças Climáticas – CMCR",
+      "setores": [
+        "Coordenadoria de Orçamento e Convênios – COC",
+        "Coordenadoria de Mudanças Climáticas – CMCR"
+      ]
+    },
+    {
+      "id": "d4c225c9-1c46-49d4-97c0-a52ae2dc464c",
+      "xPercent": 78.76243258877754,
+      "yPercent": 36.30693693394818,
+      "setores": [
+        "Gerência de Execução e Orçamento – GEOR"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "0a93a666-0506-4842-a204-9c8675119fc2",
+      "xPercent": 81.38983746664428,
+      "yPercent": 33.75908171051322,
+      "setores": [
+        "Coordenadoria de Arrecadação – CAR"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "d3384b2b-b804-4489-920c-7e9e1c468391",
+      "xPercent": 85.09208979454739,
+      "yPercent": 23.992303354012538,
+      "andar": "ambas",
+      "setorBaixo": "Coordenadoria de Gestão de Pessoas – CGP",
+      "setorCima": "Coordenadoria da Fauna e Recursos Pesqueiros – CFRP",
+      "setores": [
+        "Coordenadoria de Gestão de Pessoas – CGP",
+        "Coordenadoria da Fauna e Recursos Pesqueiros – CFRP"
+      ]
+    },
+    {
+      "id": "bf0bc229-75a0-46cc-960a-12e342267e2f",
+      "xPercent": 85.21151728899588,
+      "yPercent": 21.01980559333842,
+      "setores": [
+        "Coordenadoria de Atividades de Pecuária Intensiva Irrigação e Aquicultura – CAPIA"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "538a00a7-46ce-4435-8117-1c4ac986a230",
+      "xPercent": 76.2544552053593,
+      "yPercent": 36.30693693394818,
+      "setores": [
+        "Coordenadoria de Ecossistema – CCRE"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "13d50347-8efc-4e32-bb23-147e77e1d928",
+      "xPercent": 40.30677937636455,
+      "yPercent": 18.89659290714262,
+      "setores": [
+        "COPA – Café e Chá"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "4632f721-f073-45cd-a2c4-93bddeaab2db",
+      "xPercent": 38.037656981843284,
+      "yPercent": 13.800882460272701,
+      "andar": "ambas",
+      "setorBaixo": "Superintendência de Gestão Florestal – SUGF",
+      "setorCima": "Coordenadoria de Atividades de Baixo Impacto – CLABI",
+      "setores": [
+        "Superintendência de Gestão Florestal – SUGF",
+        "Coordenadoria de Atividades de Baixo Impacto – CLABI"
+      ]
+    },
+    {
+      "id": "54468d2c-ca6b-422c-8de2-a0cf68091068",
+      "xPercent": 67.17796562727425,
+      "yPercent": 13.163918654413962,
+      "setores": [
+        "Coordenadoria de Patrimônio e Almoxarifado – CPAL"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "9d98a4f1-efd2-47a9-abf5-963c0dd02b3c",
+      "xPercent": 68.61109556065611,
+      "yPercent": 0.84928507447832,
+      "andar": "ambas",
+      "setorBaixo": "Gerência de Protocolo – GPROT",
+      "setorCima": "Gabinete da Secretaria Adjunta de Gestão Ambiental – GSAGA",
+      "setores": [
+        "Gerência de Protocolo – GPROT",
+        "Gabinete da Secretaria Adjunta de Gestão Ambiental – GSAGA"
+      ]
+    },
+    {
+      "id": "dbc6c2c6-20fd-4f90-b47e-bc12f4097849",
+      "xPercent": 63.47571329937114,
+      "yPercent": 1.0616063430979,
+      "andar": "ambas",
+      "setorBaixo": "Gabinete da Secretaria Adjunta de Licenciamento Ambiental e Recursos Hídricos – GSALARH",
+      "setorCima": "Coordenadoria Atendimento ao Cidadão – CATE",
+      "setores": [
+        "Gabinete da Secretaria Adjunta de Licenciamento Ambiental e Recursos Hídricos – GSALARH",
+        "Coordenadoria Atendimento ao Cidadão – CATE"
+      ]
+    },
+    {
+      "id": "6f2ee431-263e-4b6f-9b18-7af644669e8c",
+      "xPercent": 69.20823303289855,
+      "yPercent": 8.4928507447832,
+      "setores": [
+        "Gerência de Serviços Gerais – GSERV"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "533225da-5961-463a-914a-d526e9e44a49",
+      "xPercent": 87.00292970572319,
+      "yPercent": 23.56766081677338,
+      "setores": [
+        "Controle Interno / Unidade Setorial – UNISECI"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "97e13d68-c4d6-4ec4-9239-a794cbdec811",
+      "xPercent": 62.162010860437775,
+      "yPercent": 39.916398500481044,
+      "andar": "ambas",
+      "setorBaixo": "Superintendência de Recursos Hídricos – SURH",
+      "setorCima": "Coordenadoria Autos de Infração – CPA",
+      "setores": [
+        "Superintendência de Recursos Hídricos – SURH",
+        "Coordenadoria Autos de Infração – CPA"
+      ]
+    },
+    {
+      "id": "3dc9ff0b-06e6-400f-964a-e2281bc71a8f",
+      "xPercent": 66.58082815503181,
+      "yPercent": 24.4169458912517,
+      "setores": [
+        "Coordenadoria de Fiscalização de Flora – CFFL"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "37e9d65e-5585-47cc-8d01-e5af02af4330",
+      "xPercent": 64.31170576051055,
+      "yPercent": 22.71837574229506,
+      "setores": [
+        "Coordenadoria de Fiscalização de Empreendimentos – CFE"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "a2b6b5d5-9854-4ba5-bdeb-2c03fba3ed96",
+      "xPercent": 65.7448356938924,
+      "yPercent": 19.321235444381777,
+      "setores": [
+        "Coordenadoria de Serviços – CSER"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "91bb4597-6d86-4970-9402-3aeab95f6940",
+      "xPercent": 67.17796562727425,
+      "yPercent": 21.44444813057758,
+      "setores": [
+        "Coordenadoria de Indústria – CIND"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "d357e2e5-f403-45c4-8bb9-a2586d8e1be0",
+      "xPercent": 56.90720110470432,
+      "yPercent": 23.56766081677338,
+      "setores": [
+        "Coordenadoria de Licenciamento de Estudo de Impacto Ambiental – CLEIA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "ee38f69f-04b2-460e-bd71-eefd7e351381",
+      "xPercent": 54.99636119352852,
+      "yPercent": 9.5544570878811,
+      "setores": [
+        "Coordenadoria de Empreendimentos Energéticos – CEE"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "26c39085-8f47-4c51-a033-f0074cbe7d0b",
+      "xPercent": 79.71785254436546,
+      "yPercent": 35.033009322230704,
+      "setores": [
+        "Coordenadoria Contábil – CCONT"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "73935a3b-f445-4a15-a4ae-3d8a625fd9e4",
+      "xPercent": 42.098191793091864,
+      "yPercent": 16.34873768370766,
+      "setores": [
+        "Coordenadoria Crédito de Recurso Florestal – CCRF"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "6518899a-7ca6-431f-b475-be31482365f1",
+      "xPercent": 73.98533281083805,
+      "yPercent": 0.84928507447832,
+      "setores": [
+        "Coordenadoria de Aquisições e Contrato – CAC"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "07617091-b9cf-4bda-9854-151670257eea",
+      "xPercent": 87.48063968351714,
+      "yPercent": 27.814086189164982,
+      "setores": [
+        "Coordenadoria de Agricultura Pecuária Extensiva e Semiextensiva – CAPEX"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "8a6b7992-336d-4b49-a0e7-ce889f57df07",
+      "xPercent": 54.04094123794062,
+      "yPercent": 96.39385595328932,
+      "setores": [
+        "Coordenadoria de Cadastro e Regularização Ambiental – CCRA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "8ecb7e94-e756-493a-8582-b83d05155a9d",
+      "xPercent": 40.187351881916065,
+      "yPercent": 10.40374216235942,
+      "setores": [
+        "Coordenadoria de Fiscalização de Fauna – CFFA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "36caf9f2-ab02-4281-bc88-01fa4d146925",
+      "xPercent": 54.399223721286084,
+      "yPercent": 67.9428059582656,
+      "setores": [
+        "Coordenadoria de Geoprocedimento e Monitoramento Ambiental – CGMA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "9c34c5d3-0e2e-416c-b1b3-b19b14ac7174",
+      "xPercent": 73.02991285525015,
+      "yPercent": 44.16282387287264,
+      "setores": [
+        "Coordenadoria de Infraestrutura – CINF"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "970a051a-5ad1-4ac8-a784-e1656befda4a",
+      "xPercent": 76.73216518315326,
+      "yPercent": 22.930697010914642,
+      "setores": [
+        "Coordenadoria de Infraestrutura de TI – CITI"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "aa73a998-732b-48ea-a425-777bd210e486",
+      "xPercent": 41.85933680419489,
+      "yPercent": 12.7392761171748,
+      "setores": [
+        "Coordenadoria de Mineração – CMIN"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "36a2fbb0-2c9a-4618-a004-9526ce12f492",
+      "xPercent": 57.146056093601295,
+      "yPercent": 45.22443021597054,
+      "setores": [
+        "Coordenadoria de Ordenamento Hídrico – COH"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "5038bf77-0c22-4d8d-9dca-9e5d5be2bb36",
+      "xPercent": 76.3738826998078,
+      "yPercent": 21.65676939919716,
+      "setores": [
+        "Coordenadoria de Planejamento, Qualidade e Segurança de TI - CPQSI"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "3c77fe23-96a4-4d39-9273-d71a6b74095f",
+      "xPercent": 46.517009087685906,
+      "yPercent": 23.992303354012538,
+      "andar": "ambas",
+      "setorBaixo": "Gerência de Transporte – GTRAN",
+      "setorCima": "Coordenadoria de Recursos Florestais – CRF",
+      "setores": [
+        "Gerência de Transporte – GTRAN",
+        "Coordenadoria de Recursos Florestais – CRF"
+      ]
+    },
+    {
+      "id": "9408941d-b68a-4a0d-8e0f-201e80119094",
+      "xPercent": 39.47078691522513,
+      "yPercent": 14.22552499751186,
+      "setores": [
+        "Coordenadoria de Reflorestamento e Queima Controlada – CAQC"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "b17fce82-4f40-48cb-b454-2f81e7480bbb",
+      "xPercent": 74.58247028308048,
+      "yPercent": 25.053909697110438,
+      "setores": [
+        "Coordenadoria de Sistemas de TI - CSTI"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "354544a4-aa1a-4dd6-873b-4dcd5b5e2af4",
+      "xPercent": 86.16693724458378,
+      "yPercent": 30.36194141259994,
+      "setores": [
+        "Gerência de Capacitação e Conhecimento – GCC"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "3df6799c-eb9f-47f3-b0c5-32adbf6c3785",
+      "xPercent": 60.728880927055926,
+      "yPercent": 17.198022758185978,
+      "setores": [
+        "Gerência de Fomento e Apoio a Comitês de Bacia Hidrográfica – GFAC"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "2ed0663b-ebff-4a90-a46f-8285d8c72310",
+      "xPercent": 76.3738826998078,
+      "yPercent": 2.1232126861958,
+      "setores": [
+        "Gerência de Gestão de Aquisições – GAQ"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "91543d6d-6238-49b8-a35b-ecbb486229df",
+      "xPercent": 74.94075276642594,
+      "yPercent": 4.67106790963076,
+      "setores": [
+        "Gerência de Gestão de Contratos – GECON"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "c7b7e10c-aee6-42c0-8102-fbb80f245529",
+      "xPercent": 77.2098751609472,
+      "yPercent": 5.3080317154895,
+      "setores": [
+        "Gerência de Informação a Aquisição e Contratos – GIAC"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "27ffdcde-adce-4d9c-b986-a4db11126681",
+      "xPercent": 52.24952882121331,
+      "yPercent": 79.83279700096209,
+      "setores": [
+        "Gerência de Monitoramento da Regularização Ambiental – GMRA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "3c12161f-6aa8-4e55-9f53-dd6dbca5788f",
+      "xPercent": 68.84995054955309,
+      "yPercent": 15.499452609229339,
+      "setores": [
+        "Gerência de Obras – GOB"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "83fe6ece-f24e-4171-bae2-391a9c6d1d85",
+      "xPercent": 71.11907294407435,
+      "yPercent": 17.198022758185978,
+      "setores": [
+        "Gerência de Patrimônio Imobiliário – GEPI"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "78190f58-9bd5-4452-b566-34b226d62030",
+      "xPercent": 19.406967847879226,
+      "yPercent": 71.97691006203762,
+      "setores": [
+        "Gerência de Patrimônio Mobiliário – GPAT"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "e7401221-9e95-475f-9312-96b59cb38f50",
+      "xPercent": 47.472429043273806,
+      "yPercent": 81.53136714991872,
+      "setores": [
+        "Gerência de Planejamento de Fiscalização e Combate ao Desmatamento – GPFCD"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "eedf6d27-aac1-4a4c-9dbf-1ac345c4acd1",
+      "xPercent": 83.53953236671705,
+      "yPercent": 34.396045516371956,
+      "setores": [
+        "Gerência de Planejamento e Monitoramento da Receita – GPMR"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "8bbb2d67-5307-4c7a-93db-77e22a53a118",
+      "xPercent": 89.39147959469294,
+      "yPercent": 25.903194771588762,
+      "setores": [
+        "Gerência de Provimento e Aplicação – GPA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "666ac896-bf91-429f-b243-1293b2537438",
+      "xPercent": 44.96445165985557,
+      "yPercent": 26.11551604020834,
+      "setores": [
+        "Gerência de Segurança de Barragens – GSB / GASUB"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "40279897-016a-4ef1-baa0-0d7920686acc",
+      "xPercent": 54.75750620463155,
+      "yPercent": 79.83279700096209,
+      "setores": [
+        "Gerência de Tipologia Vegetal – GTV"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "382254f5-3d70-4992-bba3-e1f7ca69b53c",
+      "xPercent": 49.14441396555263,
+      "yPercent": 30.36194141259994,
+      "setores": [
+        "Gerência de Outorga – GOUT"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "3203f8ab-7bd9-4fd7-8464-2f70434ecd32",
+      "xPercent": 14.032730597697288,
+      "yPercent": 12.7392761171748,
+      "setores": [
+        "Gerência Saúde e Segurança no Trabalho – GSST"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "68ebd050-5d66-471a-9216-32217f5b6a53",
+      "xPercent": 14.152158092145775,
+      "yPercent": 7.4312444016853,
+      "setores": [
+        "Gerência Saúde e Segurança – Psicossocial"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "1ccb3615-6048-4843-85b9-1cc9c60f0eac",
+      "xPercent": 68.84995054955309,
+      "yPercent": 67.30584215240685,
+      "setores": [
+        "Gerência de Laboratório"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "caa3ad02-c394-4b37-be27-916b406b927c",
+      "xPercent": 60.49002593815895,
+      "yPercent": 20.59516305609926,
+      "setores": [
+        "Monitoramento de Eventos e Dados Hidrológicos – Sala de Situação – COH"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "0f05fb88-7276-40a2-b937-207d251f42e7",
+      "xPercent": 77.56815764429267,
+      "yPercent": 39.06711342600272,
+      "setores": [
+        "Núcleo de Gestão Estratégica para Resultados – NGER"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "f749ff46-1692-4226-aa7c-83161b9e9657",
+      "xPercent": 22.27322771464293,
+      "yPercent": 2.1232126861958,
+      "setores": [
+        "Ouvidoria – OUV"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "72e30951-10e9-4bba-8e82-09ef32fd311d",
+      "xPercent": 47.35300154882532,
+      "yPercent": 75.3740503599509,
+      "setores": [
+        "Suf Processos / Suf Apoio"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "e0f1cfa9-9ce9-493d-91e6-cca1eae54bfe",
+      "xPercent": 53.3243762712497,
+      "yPercent": 36.0946156653286,
+      "setores": [
+        "Superintendência de Procedimentos Administrativos e Autos de Infração – SGPA"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "78ee8da4-8d78-45d8-937b-1f6eee8026c4",
+      "xPercent": 47.11414655992834,
+      "yPercent": 69.64137610722224,
+      "setores": [
+        "Superintendência de Regularização e Monitoramento Ambiental – SRMA"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "8e085649-3664-4cd0-9cad-ee2b992fffdb",
+      "xPercent": 75.2990352497714,
+      "yPercent": 18.0473078326643,
+      "setores": [
+        "Superintendência de Tecnologia da Informação – STI"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "5b434c62-4ac5-4c3b-8cf4-8f71142e789d",
+      "xPercent": 19.526395342327714,
+      "yPercent": 5.09571044686992,
+      "setores": [
+        "Unidade Setorial de Correição - UNISECO"
+      ],
+      "andar": "baixo"
+    },
+    {
+      "id": "2816a847-2c4c-47a6-81f0-e409b93d8b65",
+      "xPercent": 82.58411241112915,
+      "yPercent": 31.42354775569784,
+      "setores": [
+        "Unidade de Programas e Projetos Estratégicos – UPPE"
+      ],
+      "andar": "cima"
+    },
+    {
+      "id": "70288e30-abcd-4a4b-b120-47420e63bf4f",
+      "xPercent": 84.13666983895949,
+      "yPercent": 36.51925820256776,
+      "setores": [
+        "Unidade Estratégica de Transparência e Geoinformação – UETG"
+      ],
+      "andar": "cima"
+    }
+  ]
